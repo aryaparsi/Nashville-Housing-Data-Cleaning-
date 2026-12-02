@@ -1,0 +1,16 @@
+NASHVILLE HOUSING - CLEANING REPORT
+========================================
+Rows before cleaning : 56,477
+Rows after cleaning  : 56,373  (104 duplicate rows removed)
+Sale dates that failed to parse : 0
+
+SoldAsVacant standardized value counts:
+     No : 51,704
+    Yes : 4,669
+
+Top 5 land-use categories by row count (avg sale price):
+  SINGLE FAMILY        avg=$     280,469  n=34,119
+  RESIDENTIAL CONDO    avg=$     436,278  n=14,064
+  VACANT RESIDENTIAL LAND avg=$     375,108  n=3,540
+  VACANT RES LAND      avg=$     238,578  n=1,549
+  DUPLEX               avg=$     259,868  n=1,372
