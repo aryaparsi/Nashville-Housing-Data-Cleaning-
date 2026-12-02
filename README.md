@@ -1,10 +1,13 @@
-What this is
+What this is ?
+
 A raw export of 56,477 property-sale records from Nashville, TN has inconsistent dates, missing addresses, inconsistent price formatting, mixed Yes/No values, and duplicate rows. This project cleans it into an analysis-ready MySQL table using SQL, orchestrated by Python, then feeds a Power BI dashboard directly off the live table.
 
 Dataset
+
 Public property-sale records for Nashville, TN (2013–2016), 56,477 rows x 19 columns. Free, publicly available for practice/learning use. CSV is included in data/.
 
 Problems found in the raw data
+
 SaleDate stored as free text ("April 9, 2013")
 SalePrice inconsistently formatted — mixes 240000 with $120,000  (dollar sign, thousands comma, trailing space)
 29 rows missing PropertyAddress
